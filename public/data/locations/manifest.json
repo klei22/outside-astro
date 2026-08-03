@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "source": "GeoNames cities1000 via cities-1000-structured@1.0.1",
+  "sourceUrl": "https://www.geonames.org/",
+  "license": "CC-BY-4.0",
+  "placeCount": 140875,
+  "shardCount": 551,
+  "latestDatasetModificationDate": "2023-03-05",
+  "shardKey": "first two normalized letters of any city-name word",
+  "fields": [
+    "geonameId",
+    "name",
+    "asciiName",
+    "countryCode",
+    "admin1Code",
+    "latitude",
+    "longitude",
+    "timeZone",
+    "population"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package": "astrosk-wasm",
+  "version": "0.3.1",
+  "releaseTag": "v0.3.1",
+  "sourceCommit": "04378d655bf8c70a88d9cadabd6eadd437661403",
+  "repository": "https://github.com/skota-in/astrosk-wasm",
+  "license": "AGPL-3.0-or-later"
+}
